@@ -1,0 +1,296 @@
+*{
+    box-sizing: border-box;
+}
+
+
+.top_right{
+    height: 25px;
+    width: 25px;
+    margin-right: 2px;
+}
+
+.phone{
+    background: linear-gradient(-130deg,rgb(225, 202, 202),rgb(9, 8, 8));
+   backdrop-filter: blur(12px) saturate(200%);
+   -webkit-backdrop-filter: blur(12px);
+    background-size: cover;
+    background-position: center;
+    height: 730px;
+    width: 380px;
+    display: grid;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    border: 8px solid black;
+    border-radius: 50px;
+}
+
+
+.phone_display{
+    border: 3px solid black;
+    border-radius: 40px;
+    padding: 10px;
+}
+
+.header {
+    display: flex;
+    position: relative;
+    
+}
+
+
+#dynamic_island{
+    text-decoration: none;
+    height: 30px;
+    width: 130px;
+    background-color: black;
+    border-radius: 20px;
+    position: relative;
+    left: 34px;
+    box-shadow: -3px -3px 20px rgb(69, 69, 69);
+    transition: .5s;
+}
+
+#dynamic_island:hover{
+    scale: 1.35;
+    position: relative;
+
+}
+
+
+#camera{
+    height: 13px;
+    width: 13px;
+    background-color: rgb(70, 66, 66);
+    margin-top: 7px;
+    margin-left: 10px;
+    border-radius: 50%;
+}
+
+.top_right{
+    position: relative;
+    right: -4rem;
+    top: 2px;
+}
+
+
+.swipe{
+    height: 8px;
+    width: 160px;
+    position: fixed;
+    left: 97px;
+    top: 42.72rem;
+    background-color: white;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.swipe:hover{
+    scale: 1.2;
+
+}
+
+svg{
+    transition: .2s;
+}
+
+svg:hover{
+    scale: 1.2;
+}
+
+#time{
+    justify-content: left;
+    margin-top: 8px;
+    scale: 1.3;
+    margin-left: 4px;
+}
+
+.icons{
+    height: 30px;
+    width: 30px;
+}
+
+
+.photo_slide{
+    position: relative;
+    top: 3rem;
+    left: 1rem;
+    width: 300px;
+    height: 280px;
+    overflow: auto;
+    display: flex;
+   box-shadow: 10px 12px 20px rgb(32, 32, 32);
+   padding: none;
+   border-radius: 15px;
+   overflow: hidden;
+   
+}
+
+img{
+    width: 340px;
+    height: 340px;
+    padding: 2px;
+    border-radius: 15px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 100%;
+    animation-name: slide;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+    animation-duration: 11s;
+    animation-fill-mode: forwards;
+
+}
+
+@keyframes slide{
+
+    10%{
+        transform: translateX(-310px);
+    }
+
+
+    23%{
+        transform: translateX(-610px);
+    }
+
+    30%{
+        transform: translateX(-940px);
+    }
+
+    40%{
+        transform: translateX(-1250px);
+    }
+    
+
+    50%{
+        transform: translateX(-1560px);
+    }
+
+
+    60%{
+        transform: translateX(-1860px);
+    }
+
+
+    70%{
+        transform: translateX(-2190px);
+    }
+
+
+    75%{
+        transform: translateX(-2310px);
+    }
+
+
+    80%{
+        transform: translateX(-2570px);
+    }
+
+
+    90%{
+        transform: translateX(-2800px);
+
+    }
+
+    100%{
+        transform: translate(-3115px);
+    }
+
+}
+
+.title{
+    position: relative;
+    top: 7rem;
+    display: flex;
+    font-size: 20px;
+    color: white;
+    font: bold;
+}
+
+#name{
+    color: rgb(202, 199, 199);
+}
+
+marquee{    
+    position: relative;
+    top: -0.5rem;
+    left: 1rem;
+    justify-content: left;
+    width: 150px;
+    
+}
+
+.double_icon{
+    justify-content: right;
+    position: relative;
+    display: flex;
+    left: 5rem;
+    gap: 4px;
+}
+
+.icons{
+   fill: white;
+   background: rgb(107, 91, 91);
+   backdrop-filter: blur(50px);
+   border-radius: 50%;
+   padding: 5px;
+   height:40px;
+   width: 40px;
+}
+
+#full_star{
+    display: none;
+}
+
+.control{
+    position: relative;
+    top: 10rem;
+    gap: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+input[type= "range"]{
+    position: relative;
+    top: 8rem;
+    left: 1rem;
+    width: 300px;
+    accent-color: white;
+
+}
+
+#timer{
+    position: relative;
+    top: 8.5rem;
+    left: .5rem;
+    display: flex;
+    color: rgb(224, 198, 198);
+    font-size: 20px;
+    gap:  15rem;
+}
+
+
+
+
+.control svg{
+    position: relative;
+    left: 2rem;
+    display: block;
+    height: 50px;
+    width: 50px; 
+    fill: white;
+}
+
+
+.backward,.pause,.forward,.play{
+    color: white;
+    background: none;
+    border: none;
+}
+
+.play{
+    display: none;
+    background: none;
+    border: none;
+}

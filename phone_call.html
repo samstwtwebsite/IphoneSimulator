@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone_call</title>
+    <link rel="stylesheet" href="phone_call.css" type="text/css">
+    <script src="https://kit.fontawesome.com/0e43992e65.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="phone">
+        <div class="phone_display">
+            <div class="header">
+                <span id="time"></span>
+
+                <a href="home.html" id="dynamic_island">
+                    <div id="camera"></div>
+                </a>
+
+
+                <svg class="top_right" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M552 120C552 106.7 541.3 96 528 96C514.7 96 504 106.7 504 120L504 520C504 533.3 514.7 544 528 544C541.3 544 552 533.3 552 520L552 120zM424 192C410.7 192 400 202.7 400 216L400 520C400 533.3 410.7 544 424 544C437.3 544 448 533.3 448 520L448 216C448 202.7 437.3 192 424 192zM344 312C344 298.7 333.3 288 320 288C306.7 288 296 298.7 296 312L296 520C296 533.3 306.7 544 320 544C333.3 544 344 533.3 344 520L344 312zM216 384C202.7 384 192 394.7 192 408L192 520C192 533.3 202.7 544 216 544C229.3 544 240 533.3 240 520L240 408C240 394.7 229.3 384 216 384zM112 448C98.7 448 88 458.7 88 472L88 520C88 533.3 98.7 544 112 544C125.3 544 136 533.3 136 520L136 472C136 458.7 125.3 448 112 448z" />
+                </svg>
+
+                <svg class="top_right" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M320 160C229.1 160 146.8 196 86.3 254.6C73.6 266.9 53.3 266.6 41.1 253.9C28.9 241.2 29.1 220.9 41.8 208.7C113.7 138.9 211.9 96 320 96C428.1 96 526.3 138.9 598.3 208.7C611 221 611.3 241.3 599 253.9C586.7 266.5 566.4 266.9 553.8 254.6C493.2 196 410.9 160 320 160zM272 496C272 469.5 293.5 448 320 448C346.5 448 368 469.5 368 496C368 522.5 346.5 544 320 544C293.5 544 272 522.5 272 496zM200 390.2C188.3 403.5 168.1 404.7 154.8 393C141.5 381.3 140.3 361.1 152 347.8C193 301.4 253.1 272 320 272C386.9 272 447 301.4 488 347.8C499.7 361.1 498.4 381.3 485.2 393C472 404.7 451.7 403.4 440 390.2C410.6 356.9 367.8 336 320 336C272.2 336 229.4 356.9 200 390.2z" />
+                </svg>
+
+                <svg class="top_right" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                    <path
+                        d="M528 192C536.8 192 544 199.2 544 208L544 432C544 440.8 536.8 448 528 448L112 448C103.2 448 96 440.8 96 432L96 208C96 199.2 103.2 192 112 192L528 192zM112 128C67.8 128 32 163.8 32 208L32 432C32 476.2 67.8 512 112 512L528 512C572.2 512 608 476.2 608 432L608 384C625.7 384 640 369.7 640 352L640 288C640 270.3 625.7 256 608 256L608 208C608 163.8 572.2 128 528 128L112 128zM168 240C154.7 240 144 250.7 144 264L144 376C144 389.3 154.7 400 168 400L472 400C485.3 400 496 389.3 496 376L496 264C496 250.7 485.3 240 472 240L168 240z" />
+                </svg>
+            </div>
+
+            <main id="main1">
+                <input type="text" id="input">
+
+                <div class="buttons">
+                    <button class="number button">1</button>
+                    <button class="number button">2</button>
+                    <button class="number button">3</button>
+                    <button class="number button">4</button>
+                    <button class="number button">5</button>
+                    <button class="number button">6</button>
+                    <button class="number button">7</button>
+                    <button class="number button">8</button>
+                    <button class="number button">9</button>
+                    <button class="button">*</button>
+                    <button class="number button">0</button>
+                    <button class=" button">#</button>
+
+                    <button class="call"><svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M224.2 89C216.3 70.1 195.7 60.1 176.1 65.4L170.6 66.9C106 84.5 50.8 147.1 66.9 223.3C104 398.3 241.7 536 416.7 573.1C493 589.3 555.5 534 573.1 469.4L574.6 463.9C580 444.2 569.9 423.6 551.1 415.8L453.8 375.3C437.3 368.4 418.2 373.2 406.8 387.1L368.2 434.3C297.9 399.4 241.3 341 208.8 269.3L253 233.3C266.9 222 271.6 202.9 264.8 186.3L224.2 89z" />
+                        </svg></button>
+
+                    <button class="backspace">
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path
+                                d="M576 192C576 156.7 547.3 128 512 128L205.3 128C188.3 128 172 134.7 160 146.7L9.4 297.4C3.4 303.4 0 311.5 0 320C0 328.5 3.4 336.6 9.4 342.6L160 493.3C172 505.3 188.3 512 205.3 512L512 512C547.3 512 576 483.3 576 448L576 192zM284.1 252.1C293.5 242.7 308.7 242.7 318 252.1L351.9 286L385.8 252.1C395.2 242.7 410.4 242.7 419.7 252.1C429 261.5 429.1 276.7 419.7 286L385.8 319.9L419.7 353.8C429.1 363.2 429.1 378.4 419.7 387.7C410.3 397 395.1 397.1 385.8 387.7L351.9 353.8L318 387.7C308.6 397.1 293.4 397.1 284.1 387.7C274.8 378.3 274.7 363.1 284.1 353.8L318 319.9L284.1 286C274.7 276.6 274.7 261.4 284.1 252.1z" />
+                        </svg>
+                    </button>
+                </div>
+
+            </main>
+
+
+            <footer>
+                <a class="swipe" href="/Users/samuel/Documents/Iphone Simulator/iphone.html"></a>
+            </footer>
+        </div>
+    </div>
+
+
+    <script src="phone_call.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+*{
+    box-sizing: border-box;
+}
+
+
+.top_right{
+    height: 25px;
+    width: 25px;
+    margin-right: 2px;
+}
+
+.phone{
+    background: url("Tems.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 730px;
+    width: 380px;
+    display: grid;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    border: 8px solid black;
+    border-radius: 50px;
+}
+
+section{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    position: relative;
+    top: 30px;
+}
+
+.phone_display{
+    border: 3px solid black;
+    border-radius: 40px;
+    padding: 10px;
+}
+
+.header {
+    display: flex;
+    position: relative;
+}
+
+span{
+    justify-content: left;
+    margin-top: 8px;
+    scale: 1.3;
+    margin-left: 4px;
+}
+
+#dynamic_island{
+    text-decoration: none;
+    height: 30px;
+    width: 130px;
+    background-color: black;
+    border-radius: 20px;
+    position: relative;
+    left: 34px;
+    box-shadow: -3px -3px 20px rgb(69, 69, 69);
+    transition: .5s;
+}
+
+#dynamic_island:hover{
+    scale: 1.35;
+    position: relative;
+
+}
+
+
+#camera{
+    height: 13px;
+    width: 13px;
+    background-color: rgb(70, 66, 66);
+    margin-top: 7px;
+    margin-left: 10px;
+    border-radius: 50%;
+}
+
+.top_right{
+    position: relative;
+    right: -4rem;
+    top: 2px;
+}
+
+
+.swipe{
+    height: 8px;
+    width: 160px;
+    position: relative;
+    left: 85px;
+    bottom: -5rem;
+    background-color: white;
+    border-radius: 20px;
+    transition: .3s;
+}
+
+.swipe:hover{
+    scale: 1.2;
+}
+
+svg{
+    transition: .2s;
+}
+
+svg:hover{
+    scale: 1.2;
+}
+
