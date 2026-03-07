@@ -24,16 +24,16 @@ let background = 3;//the number of background available
 document.addEventListener('dblclick', () => {
     i++;
    if(i == background - 2){
-    iphoneBackground.style.background = "url('/Users/samuel/Documents/Iphone Simulator/IMG_6488.jpg') " ;
+    iphoneBackground.style.background = "url('/Users/samuel/Documents/IphoneSimulator/IMG_6488.jpg') " ;
     iphoneBackground.style.backgroundSize = "cover";
     iphoneBackground.style.backgroundPosition = "center";
    }else if (i == background -1){
-    iphoneBackground.style.background = "url('/Users/samuel/Documents/Iphone Simulator/IMG_6453 2.jpg') " ;
+    iphoneBackground.style.background = "url('/Users/samuel/Documents/IphoneSimulator/IMG_6453 2.jpg') " ;
     iphoneBackground.style.backgroundSize = "cover";
     iphoneBackground.style.backgroundPosition = "center";
    } else if(i == background || i == 0){
     i = 0;
-    iphoneBackground.style.background = "url('/Users/samuel/Documents/Iphone Simulator/Tems.jpg') " ;
+    iphoneBackground.style.background = "url('/Users/samuel/Documents/IphoneSimulator/Tems.jpg') " ;
     iphoneBackground.style.backgroundSize = "cover";
     iphoneBackground.style.backgroundPosition = "center";
    }
